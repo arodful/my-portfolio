@@ -1,0 +1,10 @@
+29/1/2025 4:56:44 am :: Occurance of 'PRO' found at : 26. Needs further verification.
+29/1/2025 4:56:44 am :: Occurance of 'PRO' found at : 26 is NOT single word. Check for 'processor'.
+29/1/2025 4:56:44 am :: Occurance of 'PRO' found at : 26 is part of PROCESSOR.Discard and check in remaining string.
+29/1/2025 4:56:44 am :: Updated processor name : AMD Ryzen 5 7600X 6-Core               
+29/1/2025 4:56:44 am :: Occurance of 'PRO' NOT found.Proceed with installation.
+29/1/2025 4:56:44 am :: Installation can CONTINUE. Processor : AMD Ryzen 5 7600X 6-Core                Manufacturer : Micro-Star International Co., Ltd.
+29/1/2025 4:56:45 am :: UpdateARP, value : HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{DBD50508-5F75-416B-995D-C42433A00944}\WindowsInstaller
+29/1/2025 4:56:45 am :: Function UpdateARP. dat File not present
+29/1/2025 4:56:45 am :: Function UpdateARP. dat File not present
+29/1/2025 4:56:45 am :: SetFolPermission_install : Not enabling as programfiles detected
